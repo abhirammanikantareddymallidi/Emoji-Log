@@ -82,7 +82,9 @@ I'd like to share what each of these emojis mean.
 - `📖 DOCS:` Emoji meaning: A "book emoji" — which means documentation or notes just like in a book.
 - `🚀 RELEASE:` Emoji meaning: A "rocket emoji" — which is meant to show a new release/launch.
 - `🤖 TEST:` Emoji meaning: A "robot emoji" — which says some test were run successfully.
-- `‼️ BREAKING:` Emoji meaning: A "bangbang emoji" — which attracts attention to a breaking change.
+- `‼️  BREAKING:` Emoji meaning: A "bangbang emoji" — which attracts attention to a breaking change.
+- `❌ REMOVE` Delete files, folders, code blocks, or dependencies.
+- `🚫 DELETE` Remove or drop unnecessary items.
 
 ##### VSCode Extension
 
